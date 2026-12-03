@@ -7,6 +7,7 @@ public class OrderProcessor {
     private final ShippingService shippingService;
     private static double tax;
 
+
     public OrderProcessor(DiscountService discountService, ShippingService shippingService) {
         this.discountService = discountService;
         this.shippingService = shippingService;
@@ -68,4 +69,6 @@ public class OrderProcessor {
     public static double getTax(){
         return tax;
     }
+
+
 }

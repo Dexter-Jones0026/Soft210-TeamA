@@ -4,5 +4,5 @@ public enum CustomerTier {
     REGULAR,
     SILVER,
     GOLD,
-    PLATINUM
+    BRONZE, PLATINUM
 }
